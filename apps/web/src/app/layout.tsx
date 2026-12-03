@@ -1,5 +1,4 @@
 import Footer from "@/app/_components/footer";
-import { HOME_OG_IMAGE_URL } from "@/lib/constants";
 import { SITE_NAME, SITE_ORIGIN } from "@/lib/site";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
@@ -17,9 +16,11 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
   description: "A statically generated blog using Next.js and Markdown.",
+  // No site-wide share image: upstream's was a "Next.js Blog Starter
+  // Example" card rendered by og-image.vercel.app. Each post sets its own
+  // cover as og:image.
   openGraph: {
     siteName: SITE_NAME,
-    images: [HOME_OG_IMAGE_URL],
   },
 };
 
