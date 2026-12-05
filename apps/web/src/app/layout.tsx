@@ -16,9 +16,8 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
   description: "A statically generated blog using Next.js and Markdown.",
-  // No site-wide share image: upstream's was a "Next.js Blog Starter
-  // Example" card rendered by og-image.vercel.app. Each post sets its own
-  // cover as og:image.
+  // No site-wide share image: upstream's was a generated "Next.js Blog
+  // Starter Example" card. Each post sets its own cover as og:image.
   openGraph: {
     siteName: SITE_NAME,
   },
